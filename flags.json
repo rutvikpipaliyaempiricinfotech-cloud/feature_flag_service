@@ -1,0 +1,50 @@
+[
+  {
+    "key": "new_checkout_flow",
+    "rollout": 25,
+    "owner": "checkout-team",
+    "description": "Rollout of the redesigned checkout page."
+  },
+  {
+    "key": "search_ranking_v2",
+    "rollout": 10,
+    "owner": "search-team",
+    "description": "Rollout of the v2 ranking model."
+  },
+  {
+    "key": "bulk_export_beta",
+    "rollout": 25,
+    "owner": "data-team",
+    "description": "Beta of bulk CSV export on the profile page."
+  },
+  {
+    "key": "dark_mode_experiment",
+    "rollout": 10,
+    "owner": "web-team",
+    "description": "Dark mode experiment."
+  },
+  {
+    "key": "express_pay",
+    "rollout": 0,
+    "owner": "payments-team",
+    "description": "In-progress rollout of the express pay button in checkout."
+  },
+  {
+    "key": "search_typo_tolerance",
+    "rollout": 0,
+    "owner": "search-team",
+    "description": "In-progress rollout of typo tolerance in search."
+  },
+  {
+    "key": "recommendations_v2",
+    "rollout": 0,
+    "owner": "growth-team",
+    "description": "Rollout of the new recommendations engine on the profile page."
+  },
+  {
+    "key": "promo_banner_v3",
+    "rollout": 60,
+    "owner": "growth-team",
+    "description": "Rollout of the v3 promotional banner."
+  }
+]

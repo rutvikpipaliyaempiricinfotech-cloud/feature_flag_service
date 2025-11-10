@@ -1,0 +1,17 @@
+{
+  "name": "feature_flag_service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small Node service with JSON-backed feature flags.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --runInBand"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
