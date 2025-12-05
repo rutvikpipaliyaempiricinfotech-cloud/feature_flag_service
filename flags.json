@@ -46,5 +46,11 @@
     "rollout": 60,
     "owner": "growth-team",
     "description": "Rollout of the v3 promotional banner."
+  },
+  {
+    "key": "legacy_invoice_pdf",
+    "rollout": 40,
+    "owner": "billing-team",
+    "description": "Switches invoice rendering to the legacy PDF generator."
   }
 ]
