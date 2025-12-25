@@ -52,5 +52,11 @@
     "rollout": 40,
     "owner": "billing-team",
     "description": "Switches invoice rendering to the legacy PDF generator."
+  },
+  {
+    "key": "payments_provider_kill_switch",
+    "rollout": 100,
+    "owner": "payments-team",
+    "description": "Emergency switch that takes the primary payment provider offline and routes checkout to the fallback processor during an outage."
   }
 ]
