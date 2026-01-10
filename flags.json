@@ -13,7 +13,7 @@
   },
   {
     "key": "bulk_export_beta",
-    "rollout": 25,
+    "rollout": 0,
     "owner": "data-team",
     "description": "Beta of bulk CSV export on the profile page."
   },
