@@ -1,5 +1,9 @@
+const { getFlag } = require("../../flags");
+
 function getPromoHint() {
-  return null;
+  return getFlag("promo_banner_v3", false)
+    ? "See this week's featured offers"
+    : null;
 }
 
 module.exports = { getPromoHint };
