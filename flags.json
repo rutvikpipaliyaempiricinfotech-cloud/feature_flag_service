@@ -1,7 +1,7 @@
 [
   {
     "key": "new_checkout_flow",
-    "rollout": 25,
+    "rollout": 100,
     "owner": "checkout-team",
     "description": "Rollout of the redesigned checkout page."
   },
