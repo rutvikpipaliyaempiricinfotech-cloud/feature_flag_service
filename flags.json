@@ -58,5 +58,11 @@
     "rollout": 100,
     "owner": "payments-team",
     "description": "Emergency switch that takes the primary payment provider offline and routes checkout to the fallback processor during an outage."
+  },
+  {
+    "key": "checkout_circuit_breaker",
+    "rollout": 100,
+    "owner": "sre",
+    "description": "Opens the circuit on the checkout retry loop when the downstream is failing."
   }
 ]
