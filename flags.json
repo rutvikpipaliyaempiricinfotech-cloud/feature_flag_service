@@ -42,12 +42,6 @@
     "description": "Rollout of the new recommendations engine on the profile page."
   },
   {
-    "key": "promo_banner_v3",
-    "rollout": 60,
-    "owner": "growth-team",
-    "description": "Rollout of the v3 promotional banner."
-  },
-  {
     "key": "legacy_invoice_pdf",
     "rollout": 40,
     "owner": "billing-team",
