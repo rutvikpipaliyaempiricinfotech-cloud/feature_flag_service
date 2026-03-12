@@ -25,13 +25,13 @@
   },
   {
     "key": "express_pay",
-    "rollout": 0,
+    "rollout": 50,
     "owner": "payments-team",
     "description": "In-progress rollout of the express pay button in checkout."
   },
   {
     "key": "search_typo_tolerance",
-    "rollout": 0,
+    "rollout": 30,
     "owner": "search-team",
     "description": "In-progress rollout of typo tolerance in search."
   },
