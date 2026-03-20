@@ -7,7 +7,7 @@
   },
   {
     "key": "search_ranking_v2",
-    "rollout": 10,
+    "rollout": 100,
     "owner": "search-team",
     "description": "Rollout of the v2 ranking model."
   },
