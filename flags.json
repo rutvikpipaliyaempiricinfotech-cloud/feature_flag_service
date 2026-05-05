@@ -37,7 +37,7 @@
   },
   {
     "key": "recommendations_v2",
-    "rollout": 0,
+    "rollout": 100,
     "owner": "growth-team",
     "description": "Rollout of the new recommendations engine on the profile page."
   },
