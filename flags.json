@@ -19,7 +19,7 @@
   },
   {
     "key": "dark_mode_experiment",
-    "rollout": 10,
+    "rollout": 0,
     "owner": "web-team",
     "description": "Dark mode experiment."
   },
