@@ -58,5 +58,11 @@
     "rollout": 100,
     "owner": "sre",
     "description": "Opens the circuit on the checkout retry loop when the downstream is failing."
+  },
+  {
+    "key": "notifications_digest",
+    "rollout": 100,
+    "owner": "notifications-team",
+    "description": "Batches notification emails into a daily digest."
   }
 ]
