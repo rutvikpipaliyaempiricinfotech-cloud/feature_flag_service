@@ -12,12 +12,6 @@
     "description": "Rollout of the v2 ranking model."
   },
   {
-    "key": "bulk_export_beta",
-    "rollout": 0,
-    "owner": "data-team",
-    "description": "Beta of bulk CSV export on the profile page."
-  },
-  {
     "key": "dark_mode_experiment",
     "rollout": 0,
     "owner": "web-team",
