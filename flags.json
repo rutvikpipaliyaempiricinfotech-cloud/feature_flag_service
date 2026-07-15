@@ -1,11 +1,5 @@
 [
   {
-    "key": "new_checkout_flow",
-    "rollout": 100,
-    "owner": "checkout-team",
-    "description": "Rollout of the redesigned checkout page."
-  },
-  {
     "key": "search_ranking_v2",
     "rollout": 100,
     "owner": "search-team",
