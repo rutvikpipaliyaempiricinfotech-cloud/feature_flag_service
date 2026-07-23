@@ -6,12 +6,6 @@
     "description": "Rollout of the redesigned checkout page."
   },
   {
-    "key": "search_ranking_v2",
-    "rollout": 100,
-    "owner": "search-team",
-    "description": "Rollout of the v2 ranking model."
-  },
-  {
     "key": "bulk_export_beta",
     "rollout": 0,
     "owner": "data-team",
