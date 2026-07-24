@@ -5,7 +5,6 @@ const { searchCatalog } = require("../src/modules/search");
 
 test("uses v2 ranking with typo tolerance", () => {
   getFlag.mockImplementation((key, fallback) => ({
-    search_ranking_v2: true,
     search_typo_tolerance: true
   })[key] ?? fallback);
 
